@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 60px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #1a9ba0;
+    border: 2px solid #1a9ba0;
+    margin-right: 10px;
+}
+
+.btn-solid {
+    background: #1a9ba0;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(90deg, #0072b5 0%, #00b4db 100%);
+    color: white;
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-side h3 {
+    font-size: 2rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.text-side h1 {
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.text-side h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.image-side img {
+    max-width: 500px;
+}
+
+/* News Marquee */
+.news-bar {
+    display: flex;
+    background: #5ce1e6;
+    color: #005082;
+    padding: 10px 0;
+    font-weight: bold;
+}
+
+.news-label {
+    color: white;
+    padding: 0 30px;
+    display: flex;
+    /* align-items: center; */
+}
+
+.marquee-container {
+    flex-grow: 1;
+    padding: 5px 0;
+}
+
+.main-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Partner Badge */
+.partner-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #e9ecef;
+    padding: 10px 30px;
+    border-radius: 50px;
+    margin-bottom: 40px;
+}
+
+.partner-badge img { height: 40px; margin-right: 15px; }
+.partner-badge p { font-weight: bold; color: #666; margin: 0; }
+.partner-badge span { color: var(--primary-blue); }
+
+/* Leadership Cards */
+.leadership-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.leader-card {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 15px 25px;
+    width: 45%;
+    text-align: left;
+}
+
+.leader-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.leader-info h3 { margin: 0; font-size: 1.2rem; }
+.leader-info p { margin: 5px 0; color: #555; }
+.read-more { text-decoration: none; color: black; font-weight: bold; font-size: 0.9rem; }
+
+/* Course Section */
+.courses-header h2 { font-size: 2rem; }
+.courses-header h2 span { color: var(--orange); }
+.sub-heading { color: var(--primary-blue); font-weight: 500; margin-bottom: 30px; }
+
+.course-grid {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.course-card {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid #333;
+    border-radius: 25px;
+    padding: 10px 15px;
+    width: 30%;
+    background: var(--bg-light);
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.course-card:hover { transform: translateY(-3px); }
+
+.icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 12px;
+}
+
+.blue { background-color: #3b5998; }
+.navy { background-color: #1a237e; }
+.sky { background-color: #0288d1; }
+
+.course-text { text-align: left; }
+.course-text .code { font-size: 0.75rem; color: #777; display: block; }
+.course-text h4 { margin: 0; font-size: 0.95rem; line-height: 1.2; }
+
+.arrow-btn { margin-left: auto; font-size: 1.2rem; }
+
+/* Explore Button */
+.explore-btn {
+    background: #fff5f0;
+    border: 1px solid var(--orange);
+    color: var(--orange);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.admission-container {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto; /* Centers the whole section on the page */
+}
+
+.title { font-size: 28px; color: orange; margin-bottom: 5px; }
+.title span { color: #2e78b8; }
+.subtitle { font-weight: bold; margin-bottom: 40px; font-size: 14px; }
+
+/* The Grid for the 2x2 steps */
+.process-grid {
+    display: grid;
+    grid-template-columns: 350px 80px 350px; /* Exact widths for cards and arrow space */
+    justify-content: center; /* Centers the grid columns */
+    align-items: center;
+    gap: 30px 0;
+    margin-bottom: 30px;
+}
+
+.step-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #333;
+    border-radius: 25px;
+    padding: 10px 20px;
+    min-width: 280px;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #4a77d4;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle img {
+    width: 35px;
+    filter: brightness(0) invert(1); /* Makes icons white */
+}
+.step-card span {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centering the Graduation card specifically */
+.final-row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.final-row .step-card {
+    width: 350px; /* Keeps same size as others */
+}
+.explore-btn:hover { background: var(--orange); color: white; }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .leadership-grid, .course-grid { flex-direction: column; align-items: center; }
+    .leader-card, .course-card { width: 90%; }
+}
